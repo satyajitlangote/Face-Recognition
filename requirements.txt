@@ -1,0 +1,9 @@
+# Face Recognition System Dependencies
+# Optimized for Python 3.10 - 3.14 on Windows, macOS, and Linux
+# Prebuilt binary wheels only - no CMake or C++ compiler required!
+
+opencv-contrib-python>=4.8.0
+numpy>=1.24.0
+pillow>=10.0.0
+flask>=3.0.0
+requests>=2.31.0

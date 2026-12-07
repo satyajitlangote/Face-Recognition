@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Auto-downloaded ONNX models & cascades (fetched by core/model_downloader.py)
+models/*.onnx
+models/*.xml
+models/*.tmp
+
+# Local runtime data (SQLite DB, enrolled face photos, CSV exports)
+data/db/
+data/faces/
+data/exports/
+
+# Logs / test artifacts
+*.log
+.pytest_cache/
+coverage.xml
